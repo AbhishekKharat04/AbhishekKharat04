@@ -1,40 +1,82 @@
 # Hi, I’m **Abhishek Kharat** 👋  
-### Automation & Robotics Engineering Student | Embedded Systems | Robotics Software Trainee
+### Engineering Student | AI & Machine Learning Enthusiast | Python • APIs • Automation | Building Practical Projects
 
-I build embedded systems and robotics workflows that **solve real tasks**, not just follow templates. From servo-driven robotic arms to sensor-based automation setups, I work at the intersection of hardware and software.  
-Currently strengthening my skills in **ROS2, Gazebo, and Computer Vision**, with a goal to move into autonomous and intelligent robotic systems.
 
----
+I’m an engineering student currently exploring AI and machine learning while building hands-on projects that combine programming, automation, and real-world problem solving.
 
-## 🚀 Projects  
-### 🔧 [Pick-and-Place Robotic Arm (3-DOF)](#)  
-*Designed in Fusion 360 • Programmed on Arduino Mega*  
-- Developed a 3-DOF robotic arm with a servo-driven gripper for sorting based on object colour and shape.  
-- Created fabrication-ready CAD models for base, linkages, joints, and gripper using Fusion 360.  
-- Programmed servo motion sequencing and control logic on Arduino Mega to perform pick-and-place operations.  
-- More details → (link will follow).
+My recent work includes Python-based tools, API integrations, and small systems that focus on functionality and learning by building. I’m especially interested in how AI can be applied to practical applications rather than just theoretical models.
 
-### 🏠 [Home Automation System – Light & Fan Control](#)  
-*Arduino UNO • LDR & DHT11 sensors • Relay control*  
-- Developed a sensor-based automation system to control lighting and fan operation based on ambient light and temperature.  
-- Implemented an I2C 16×2 LCD module to display real-time temperature, humidity, and light status.  
-- Programmed Arduino logic for automatic actuation (“dark → light ON”, “temp > threshold → fan ON”) using relay-driven outputs.  
-- More details → (link will follow).
+Right now, I’m focused on strengthening my foundations in programming, experimenting with AI workflows, and gradually moving toward building smarter, data-driven applications.
+
+My goal is simple: learn deeply, build consistently, and grow into an AI-focused software engineer.
 
 ---
 
-## 🛠️ Tech Stack  
-**Programming:** Python, C++  
-**Embedded & Electronics:** Arduino UNO/Mega, Sensors (LDR, DHT11), Relays, Servo motors, I2C LCD  
-**Robotics & Automation:** Pick-and-place mechanisms, Motion sequencing, Basic forward & inverse kinematics, Sensor-based object detection  
-**Software & Tools:** Linux (Ubuntu), Git/GitHub, Fusion 360, MATLAB, Ansys  
-**Currently Learning:** ROS2 · Gazebo · OpenCV · Machine Learning for Robotics
+### 🧰 Python Mini Projects Collection
+A collection of small but functional tools focused on strengthening core programming skills.
 
+- File handling utilities, API integrations, and automation scripts  
+- Hands-on experience with debugging, error handling, and real data  
+
+**Focus:** building strong programming fundamentals for future AI/ML projects  
+
+---
+
+### 🌐 Web Scraper & Data Processing
+Extracted and structured data from web pages using Python.
+
+- Parsed HTML with BeautifulSoup  
+- Stored structured data in CSV  
+
+**Focus:** understanding data collection pipelines  
+
+---
+
+### 🔗 API Integration
+Worked with public APIs to retrieve and process real-time data.
+
+- Fetched and parsed JSON responses  
+- Implemented basic error handling  
+
+**Focus:** working with external data sources  
+
+---
+
+### 🔐 File Encryption
+Implemented a simple encryption/decryption workflow.
+
+- Used Fernet symmetric encryption  
+- Practiced secure file handling  
+
+**Focus:** security fundamentals  
+
+---
+
+### ♟ N-Queens Algorithm
+Solved the N-Queens problem using recursion and backtracking.
+
+- Implemented constraint checks  
+- Strengthened algorithmic thinking  
+
+**Focus:** problem-solving skills  
+
+---
+
+🤖 AI Project (In Progress)
+Currently working on my first AI-focused project involving data analysis and model experimentation.
+
+---
+
+## 🛠️ Tech Stack 
+
+- **Programming:** Python, C++ , Java 
+- **Concepts:** Problem solving, scripting, APIs, data handling  
+- **Tools:** Git, GitHub, Linux, Jupyter Notebook 
+- **Learning:** Machine Learning fundamentals, AI workflows, cloud basics, workflow automation tools  
 ---
 
 ## 🎯 Looking For  
-Internship or project collaboration in **robotics software, embedded systems, automation**, or **augmented simulation** environments.  
-If you’re working on similar domains (robotic arms, sensor systems, ROS2), let’s connect!
+Interested in internships, collaborations, or projects related to AI, machine learning, or software development where I can learn and contribute while building real-world experience.
 
 ---
 
