@@ -1,85 +1,20 @@
-# Hi, I’m **Abhishek Kharat** 👋  
-### Engineering Student | AI & Machine Learning Enthusiast | Python • APIs • Automation | Building Practical Projects
+# Abhishek Kharat
 
+I’m a final-year B.E. student in Automation and Robotics at Modern Education Society’s Wadia College of Engineering, Pune. My focus is applied machine learning. I’m particularly interested in how to evaluate a model’s decisions and how to run it when computing power is limited.
 
-I’m an engineering student currently exploring AI and machine learning while building hands-on projects that combine programming, automation, and real-world problem solving.
+## Selected projects
 
-My recent work includes Python-based tools, API integrations, and small systems that focus on functionality and learning by building. I’m especially interested in how AI can be applied to practical applications rather than just theoretical models.
+### [Industrial defect inspection](https://github.com/AbhishekKharat04/defect-rag)
+Given a photo of a manufactured part, which reference images help explain a possible defect? This project uses CLIP to encode the photo and Qdrant to retrieve visually similar examples for a vision-language model. The [pipeline test](https://github.com/AbhishekKharat04/defect-rag/blob/main/tests/test_pipeline.py) shows how an image moves from encoding through retrieval, with a mock generator for the final answer.
 
-Right now, I’m focused on strengthening my foundations in programming, experimenting with AI workflows, and gradually moving toward building smarter, data-driven applications.
+### [Disaster response environment](https://github.com/AbhishekKharat04/disaster_response_env)
+An OpenEnv simulation for evaluating how an agent allocates limited resources during a fire, earthquake, or hurricane. The [grading code](https://github.com/AbhishekKharat04/disaster_response_env/blob/master/server/grader.py) checks whether the agent sends resources where they are needed and adjusts its decisions as conditions change.
 
-My goal is simple: learn deeply, build consistently, and grow into an AI-focused software engineer.
+### [ShipSage](https://github.com/AbhishekKharat04/repo-sage)
+A deployment-planning tool built for the IBM Bob Hackathon. It inspects a GitHub repository for signals such as tests, Docker configuration, and CI workflows, then generates starter files for review. The [repository analyzer](https://github.com/AbhishekKharat04/repo-sage/blob/master/analyzer.py) shows how it selects files and identifies the project’s stack.
 
----
+## Final-year project
 
-### 🧰 Python Mini Projects Collection
-A collection of small but functional tools focused on strengthening core programming skills.
+My team is developing a mobile robot that inspects objects before picking and placing them. A Raspberry Pi 4B is our compute target. The question I want to test is how reliably a lightweight detector can identify an object, and how long each prediction takes on the Pi’s CPU.
 
-- File handling utilities, API integrations, and automation scripts  
-- Hands-on experience with debugging, error handling, and real data  
-
-**Focus:** building strong programming fundamentals for future AI/ML projects  
-
----
-
-### 🌐 Web Scraper & Data Processing
-Extracted and structured data from web pages using Python.
-
-- Parsed HTML with BeautifulSoup  
-- Stored structured data in CSV  
-
-**Focus:** understanding data collection pipelines  
-
----
-
-### 🔗 API Integration
-Worked with public APIs to retrieve and process real-time data.
-
-- Fetched and parsed JSON responses  
-- Implemented basic error handling  
-
-**Focus:** working with external data sources  
-
----
-
-### 🔐 File Encryption
-Implemented a simple encryption/decryption workflow.
-
-- Used Fernet symmetric encryption  
-- Practiced secure file handling  
-
-**Focus:** security fundamentals  
-
----
-
-### ♟ N-Queens Algorithm
-Solved the N-Queens problem using recursion and backtracking.
-
-- Implemented constraint checks  
-- Strengthened algorithmic thinking  
-
-**Focus:** problem-solving skills  
-
----
-
-🤖 AI Project (In Progress)
-Currently working on my first AI-focused project involving data analysis and model experimentation.
-
----
-
-## 🛠️ Tech Stack 
-
-- **Programming:** Python, C++ , Java 
-- **Concepts:** Problem solving, scripting, APIs, data handling  
-- **Tools:** Git, GitHub, Linux, Jupyter Notebook 
-- **Learning:** Machine Learning fundamentals, AI workflows, cloud basics, workflow automation tools  
----
-
-## 🎯 Looking For  
-Interested in internships, collaborations, or projects related to AI, machine learning, or software development where I can learn and contribute while building real-world experience.
-
----
-
-## 📬 Connect With Me  
-[LinkedIn](www.linkedin.com/in/abhishek-robotics) · [GitHub](https://github.com/AbhishekKharat04) · abhikharat0424@gmail.com  
-
+[LinkedIn](https://www.linkedin.com/in/abhishek-robotics/) · [Email](mailto:abhikharat0424@gmail.com)
